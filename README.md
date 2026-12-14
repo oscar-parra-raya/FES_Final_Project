@@ -21,13 +21,13 @@ Primera versión base: utiliza mediciones simuladas. Todavía no realiza pruebas
 Desde la carpeta `SpeedCheck`, ejecutar:
 
 ```bash
-python3 main.py
+python main.py
 ```
 
 ## Cómo ejecutar las pruebas
 
 ```bash
-python3 -m unittest discover -s tests
+python -m unittest discover -s tests
 ```
 
 ## Estructura
@@ -42,7 +42,7 @@ python3 -m unittest discover -s tests
 
 ## Criterios iniciales de calidad
 
-Los valores de clasificación son orientativos y se podrán ajustar y justificar en la memoria:
+Los umbrales de clasificación son orientativos y se podrán ajustar y justificar en la memoria:
 - Excelente: ping < 50 ms, jitter < 10 ms y pérdida < 1%.
 - Buena: ping < 100 ms, jitter < 20 ms y pérdida < 2%.
 - Regular: ping < 150 ms, jitter < 30 ms y pérdida < 5%.
@@ -55,3 +55,14 @@ Los valores de clasificación son orientativos y se podrán ajustar y justificar
 3. Añadir estadísticas y comparación de sesiones.
 4. Incorporar gráficos e interfaz gráfica, si procede.
 5. Ampliar las pruebas y documentar las limitaciones.
+
+
+## Repositori GitHub
+
+https://github.com/oscar-parra-raya/FES_Final_Project
+
+## Estat de la versió beta
+
+Aquesta versió utilitza dades simulades. Encara no realitza mesures reals d'Internet.
+Per executar el programa: `python3 main.py`.
+Per executar les proves: `python3 -m unittest discover -s tests -v`.
